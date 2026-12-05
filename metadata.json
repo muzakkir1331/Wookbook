@@ -1,0 +1,6 @@
+{
+  "name": "SkyCat Play",
+  "description": "Cat-themed offline-first landscape tablet toddler workbook for flights with multi-touch paw finger paint, 4-kitten soundboard, slow cat-cloud bubble pop, peek-a-boo hiding spots, bottom 15% palm-rest safe zone, and a 3-second Parent Gate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

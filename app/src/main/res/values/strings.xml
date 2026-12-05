@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">SkyCat Play</string>
+
+    <!-- Parent Gate -->
+    <string name="parent_gate_cd">Parent Gate. Press and hold for 3 seconds to switch activities.</string>
+    <string name="parent_gate_hold_hint">Hold 3s</string>
+    <string name="parent_gate_title">Parent Gate</string>
+    <string name="parent_gate_subtitle">Pick a purr-fect activity for your little traveler</string>
+    <string name="parent_gate_offline_badge">100% Offline Flight Ready</string>
+    <string name="parent_gate_sound_on">Sounds On</string>
+    <string name="parent_gate_sound_muted">Sounds Muted</string>
+    <string name="parent_gate_clear_paint">Clear Paint</string>
+    <string name="parent_gate_reset_peekaboo">Tuck Kittens In</string>
+    <string name="parent_gate_resume_play">Back to Play</string>
+
+    <!-- Activities -->
+    <string name="activity_finger_paint">Paw Paint</string>
+    <string name="activity_finger_paint_desc">Multi-touch washable colors &amp; paw sparkles</string>
+    <string name="activity_animals">Kitty Sounds</string>
+    <string name="activity_animals_desc">4 bouncy kittens with meows, purrs &amp; chirps</string>
+    <string name="activity_bubbles">Kitty Bubbles</string>
+    <string name="activity_bubbles_desc">Slow floating bubbles &amp; dreamy cat clouds</string>
+    <string name="activity_peekaboo">Peek-a-Mew</string>
+    <string name="activity_peekaboo_desc">3D flip boxes &amp; baskets hiding sleepy kittens</string>
+
+    <!-- Cat Friends -->
+    <string name="cat_tabby_name">Sunny</string>
+    <string name="cat_tabby_sound">MEOW!</string>
+    <string name="cat_tuxedo_name">Boots</string>
+    <string name="cat_tuxedo_sound">PURR!</string>
+    <string name="cat_calico_name">Peaches</string>
+    <string name="cat_calico_sound">MEW!</string>
+    <string name="cat_siamese_name">Mochi</string>
+    <string name="cat_siamese_sound">CHIRP!</string>
+
+    <!-- Peek-a-Boo Cat Hiding Spots -->
+    <string name="peekaboo_prompt">Peek-a-Mew!</string>
+    <string name="peekaboo_hiding_box">Cardboard Box</string>
+    <string name="peekaboo_hiding_yarn">Yarn Basket</string>
+    <string name="peekaboo_hiding_window">Sunny Window</string>
+    <string name="peekaboo_hiding_blanket">Cozy Blanket</string>
+
+    <!-- Finger Paint -->
+    <string name="paint_color_berry">Berry Red paint</string>
+    <string name="paint_color_tangerine">Ginger Cat paint</string>
+    <string name="paint_color_sunshine">Buttercup paint</string>
+    <string name="paint_color_meadow">Catnip Mint paint</string>
+    <string name="paint_color_sky">Sky Blue paint</string>
+    <string name="paint_color_grape">Lavender paint</string>
+    <string name="paint_color_rainbow">Rainbow paw paint</string>
+
+    <!-- Palm Rest Safe Zone -->
+    <string name="palm_rest_zone_cd">Cat paw palm rest safe zone, no buttons here</string>
+</resources>
